@@ -3,6 +3,8 @@ local mod = "SUPER"
 -- applications
 hl.bind(mod .. "+ return", hl.dsp.exec_cmd("foot"))
 hl.bind(mod .. " + D", hl.dsp.exec_cmd("wofi --show=drun"))
+hl.bind(mod .. " + B", hl.dsp.exec_cmd("firefox"))
+hl.bind(mod .. " + M", hl.dsp.exec_cmd("spotify-launcher"))
 
 -- exit hyprland 
 hl.bind(mod .. " + SHIFT + E", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
