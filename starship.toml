@@ -94,9 +94,9 @@ format = '[](bold fg:255)[󰉋 → $path]($style)[](bold fg:255)'
 "Documents" = "  "
 "Downloads" = "  "
 "Music" = " 󰎈 "
-"Pictures" = "  "
+"photos" = "  "
 "Videos" = "  "
-"GitHub" = " 󰊤 "
+"projects" = " 󰊤 "
 
 [cmd_duration]
 min_time = 0

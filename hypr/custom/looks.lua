@@ -26,7 +26,7 @@ hl.gesture({
 hl.config({
     general = {
         gaps_in = 4,
-        gaps_out = 10,
+        gaps_out = 20,
 
         border_size = 1,
 
@@ -112,3 +112,8 @@ hl.config({
         force_zero_scaling = true
     }
 })
+
+-- cursor
+hl.env("XCURSOR_SIZE", "24")
+hl.env("HYPRCURSOR_SIZE", "24")
+hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Ice")
