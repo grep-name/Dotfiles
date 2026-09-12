@@ -2,7 +2,7 @@ local mod = "SUPER"
 
 -- applications
 hl.bind(mod .. "+ return", hl.dsp.exec_cmd("foot"))
-hl.bind(mod .. " + D", hl.dsp.exec_cmd("wofi --show=drun"))
+hl.bind(mod .. " + D", hl.dsp.exec_cmd("env GTK_THEME=Adwaita:dark wofi --show=drun"))
 hl.bind(mod .. " + B", hl.dsp.exec_cmd("firefox"))
 hl.bind(mod .. " + M", hl.dsp.exec_cmd("spotify-launcher"))
 
