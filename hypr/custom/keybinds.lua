@@ -3,8 +3,11 @@ local mod = "SUPER"
 -- applications
 hl.bind(mod .. "+ return", hl.dsp.exec_cmd("foot"))
 hl.bind(mod .. " + D", hl.dsp.exec_cmd("env GTK_THEME=Adwaita:dark wofi --show=drun"))
-hl.bind(mod .. " + B", hl.dsp.exec_cmd("firefox"))
+hl.bind(mod .. " + B", hl.dsp.exec_cmd("google-chrome-stable"))
 hl.bind(mod .. " + M", hl.dsp.exec_cmd("spotify-launcher"))
+
+-- sccrenshot
+hl.bind(mod .. " + C", hl.dsp.exec_cmd("grim -g \"$(slurp)\" ~/photos/screenshot_$(date +'%Y-%m-%d-%H%M%S.png')"))
 
 -- exit hyprland 
 hl.bind(mod .. " + SHIFT + E", hl.dsp.exec_cmd("command -v hyprshutdown >/dev/null 2>&1 && hyprshutdown || hyprctl dispatch 'hl.dsp.exit()'"))
