@@ -1,1 +1,0 @@
-sudo cp -r ~/projects/Dotfiles/* ~/.config/
