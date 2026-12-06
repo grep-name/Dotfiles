@@ -1,0 +1,80 @@
+# Official repo packages. Lines starting with # are ignored.
+
+# --- build myshell
+base-devel
+git
+meson
+ninja
+wayland
+wayland-protocols
+libglvnd
+mesa
+freetype2
+harfbuzz
+fontconfig
+libxkbcommon
+pam
+
+# --- desktop
+hyprland
+hypridle
+hyprlock
+hyprsunset
+xdg-desktop-portal
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+xdg-user-dirs
+polkit-gnome
+gnome-keyring
+glib2
+
+# --- services myshell talks to
+pipewire
+pipewire-pulse
+wireplumber
+libpulse
+bluez
+bluez-utils
+networkmanager
+power-profiles-daemon
+upower
+brightnessctl
+playerctl
+matugen
+curl
+
+# --- tools the shortcuts use
+grim
+slurp
+wl-clipboard
+cliphist
+zenity
+foot
+thunar
+gvfs
+
+# --- shell and fonts
+fish
+starship
+eza
+noto-fonts
+ttf-jetbrains-mono-nerd
+
+# --- everyday CLI
+wget
+jq
+ripgrep
+rsync
+bc
+unzip
+zip
+htop
+neovim
+ffmpeg
+
+# --- apps (remove any you don't want)
+discord
+obsidian
+readest
+spotify-launcher
+npm

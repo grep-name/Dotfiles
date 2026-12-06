@@ -1,0 +1,8 @@
+# AUR packages, installed with yay. Lines starting with # are ignored.
+adw-gtk-theme-git
+breeze-plus
+bibata-cursor-theme-bin
+ttf-material-symbols-variable-git
+ttf-twemoji
+google-chrome
+visual-studio-code-bin
